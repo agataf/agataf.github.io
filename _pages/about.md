@@ -37,6 +37,15 @@ factors and their interactions.
 Selected Academic Publications
 ======
 
+<b>A microsimulation-based approach for mitigating societal bias in chronic kidney disease data</b>
+<br>
+<u>Agata Foryciarz</u>, Fernando Alarid-Escudero, Gabriela Basel, Marika Cusick, Robert L. Phillips, Andrew Bazemore, Alyce S. Adams, Sherri Rose
+<br>
+<i>Medical Decision Making 2026;0(0). doi:10.1177/0272989X261432162</i>
+<br>
+\[<a href="https://journals.sagepub.com/doi/10.1177/0272989X261432162">paper</a>\]
+\[<a href="https://github.com/StanfordHPDS/data_transformation">code</a>\]
+
 <b>Causal modeling of chronic kidney disease in a participatory framework for informing the inclusion of social drivers in health algorithms</b>
 <br>
 <u>Agata Foryciarz</u>\*, Neha Srivathsa\*, Oshra Sedan, Lisa Goldman Rosas, Sherri Rose
@@ -44,18 +53,6 @@ Selected Academic Publications
 <i>Journal of the American Medical Informatics Association 2026, ocag019.</i>
 <br>
 \[<a href="https://academic.oup.com/jamia/advance-article/doi/10.1093/jamia/ocag019/8471648">paper</a>\]
-
-<b>A microsimulation-based approach for mitigating societal bias in chronic kidney disease data</b>
-<br>
-<u>Agata Foryciarz</u>, Fernando Alarid-Escudero, Gabriela Basel, Marika Cusick, Robert L. Phillips, Andrew Bazemore, Alyce S. Adams, Sherri Rose
-<br>
-<i>In press, Medical Decision Making 2026</i>
-<br>
-\[<a href="https://www.medrxiv.org/content/10.1101/2025.04.03.25325206v1">medRxiv preprint</a>\]
-\[<a href="https://github.com/StanfordHPDS/data_transformation">code</a>\]
-* Joint Statistical Meetings 2024 Invited Paper
-* RAND Statistics Seminar Series 2024
-* International Conference on Health Policy Statistics 2025 Presentation
 
 <b> Penalized fair regression for multiple groups in chronic kidney disease </b>
 <br>
