@@ -33,6 +33,18 @@ were guided through a multi-step process of constructing a causal loop diagram r
 factors and their interactions.
 -->
 
+Ongoing Projects
+======
+<b>The forgotten middle at work: examining employment status-specific declines in health and well-being across middle income strata</b>
+<br>
+<u>Agata Foryciarz</u>, Christian Jackson, John W. Rowe, David H. Rehkopf
+<br>
+
+
+<b>Aligning microsimulation models with life course theory: a Future Adult Model simulation study</b>
+<br>
+<u>Agata Foryciarz</u>, Jack M. Chapel, Bryan Tysinger, David H. Rehkopf
+<br>
 
 Selected Academic Publications
 ======
