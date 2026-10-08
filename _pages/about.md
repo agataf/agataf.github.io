@@ -17,7 +17,7 @@ I am an interdisciplinary population health researcher and a postdoctoral fellow
 
 My current work examines social factors contributing to health declines among middle aged and older US adults, with a particular focus on income and labor. I am also developing methods to generate improved projections of future population health by aligning microsimulation model specification with life course theory.
 
-Previously, I completed a PhD dissertation in computer science titled _Statistical and mixed-methods approaches for analyzing health consequences of medical algorithms_, under the supervision of Professor [Sherri Rose](http://drsherrirose.org/). I was also a member of the [Health Policy Data Science Lab](http://healthpolicydatascience.org/) at the Stanford Department of Health Policy.
+Previously, I completed a PhD dissertation at Stanford Computer Science titled _Statistical and mixed-methods approaches for analyzing health consequences of medical algorithms_, under the supervision of Professor [Sherri Rose](http://drsherrirose.org/). I was also a member of the [Health Policy Data Science Lab](http://healthpolicydatascience.org/) at the Stanford Department of Health Policy.
 
 <!-- 
 During my PhD, I was also a member of the [Shah lab](https://shahlab.stanford.edu/), a Technology & Racial Equity graduate fellow at the [Center for
