@@ -50,8 +50,16 @@ Ongoing Projects
 <u>Agata Foryciarz</u>, PhuongGiang Nguyen, Jack M. Chapel, Bryan Tysinger, David H. Rehkopf
 <br>
 
-Selected Academic Publications
+Academic Publications
 ======
+
+<b> Penalized fair regression for multiple groups in chronic kidney disease </b>
+<br>
+Carter H. Nakamoto, Lucia Lushi Chen, <u>Agata Foryciarz</u>, Sherri Rose
+<br>
+<i>Biometrics, vol. 82, no. 4, Dec. 2026, p. ujag194.</i>
+<br>
+\[<a href="https://academic.oup.com/biometrics/article/82/4/ujag194/9137019">paper</a>\]
 
 <b>A microsimulation-based approach for mitigating societal bias in chronic kidney disease data</b>
 <br>
@@ -69,14 +77,6 @@ Selected Academic Publications
 <i>Journal of the American Medical Informatics Association 2026, ocag019.</i>
 <br>
 \[<a href="https://academic.oup.com/jamia/advance-article/doi/10.1093/jamia/ocag019/8471648">paper</a>\]
-
-<b> Penalized fair regression for multiple groups in chronic kidney disease </b>
-<br>
-Carter H. Nakamoto, Lucia Lushi Chen, <u>Agata Foryciarz</u>, Sherri Rose
-<br>
-<i>Under review</i>
-<br>
-\[<a href="https://arxiv.org/abs/2512.17340">preprint</a>\]
 
 <b>Statistical and mixed-methods approaches for analyzing health consequences of medical algorithms</b>
 <br>
